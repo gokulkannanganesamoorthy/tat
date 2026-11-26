@@ -1,17 +1,16 @@
-import React from 'react';
-import ContactForm from '../components/ContactForm';
+import EnquirySection from '../components/EnquirySection';
 import SEO from '../components/SEO';
 
 const Contact = () => {
   return (
     <>
-      <SEO 
-        title="Contact" 
-        description="Get in touch with THE ADS TAG. Let's engineer your digital environment." 
-        url="/contact" 
+      <SEO
+        title="Enquire About a Campaign"
+        description="Book a Test Campaign Shoot or enquire about a creative brand campaign with The Ads Tag."
+        url="/contact"
       />
-      <div style={{ width: '100vw', minHeight: '100vh', backgroundColor: '#F7F4ED' }}>
-        <ContactForm />
+      <div style={{ width: '100vw', minHeight: '100vh', backgroundColor: '#060606', paddingTop: '4rem' }}>
+        <EnquirySection preselectedOption="Test Campaign Shoot" />
       </div>
     </>
   );

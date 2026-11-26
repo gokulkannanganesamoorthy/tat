@@ -9,45 +9,45 @@ gsap.registerPlugin(ScrollTrigger, Draggable);
 const servicesData = [
   {
     id: '01',
-    title: 'BRAND CONSULTATION',
-    desc: 'Free discovery about what your brand needs.',
-    sub: [],
+    title: 'TEST CAMPAIGN SHOOTS',
+    desc: 'Low-commitment, season-ready campaign concepts to experience our creative thinking first.',
+    sub: ['MARKET FIT', 'STORYLINING', 'PRODUCTION'],
   },
   {
     id: '02',
-    title: 'CAMPAIGN PLAN',
-    desc: 'Comprehensive campaign planning across different platforms.',
-    sub: [],
+    title: 'COMPETITOR DECODING',
+    desc: 'We audit who is posting what, how often, and where your brand has an unfair opening.',
+    sub: ['FREQUENCY', 'PERCEPTION', 'GAPS'],
   },
   {
     id: '03',
-    title: 'SOCIAL CONTENT',
-    desc: 'Social media content creation.',
-    sub: [],
+    title: 'CAMPAIGN STORYLINING',
+    desc: 'Tailor-made concepts, scripts, and visual direction built around your product and season.',
+    sub: ['CONCEPTS', 'SCRIPTS', 'APPROVALS'],
   },
   {
     id: '04',
-    title: 'SOCIAL MANAGEMENT',
-    desc: 'End to end social media management.',
-    sub: [],
+    title: 'CINEMATIC SHOOTS',
+    desc: 'High-craft ad films, photography, and platform-native storytelling where every frame has a purpose.',
+    sub: ['FILMS', 'STILLS', 'DIRECTION'],
   },
   {
     id: '05',
-    title: 'EVENT CURATION',
-    desc: 'Inhouse and outside event planning and execution tailored to your campaign.',
-    sub: [],
+    title: 'SOCIAL STORYTELLING',
+    desc: 'No 5-reels-5-statics copy-paste. Intentional campaigns that make feeds impossible to scroll past.',
+    sub: ['NO PACKAGES', 'CUSTOM SCOPE'],
   },
   {
     id: '06',
-    title: 'PR & MEDIA',
-    desc: 'Magazine, potential influencers, creators, and Radio.',
-    sub: [],
+    title: 'EXPERIENTIAL & PR',
+    desc: 'Launch moments, creators, press, and cultural activations aligned with your brand story.',
+    sub: ['EVENTS', 'CREATORS', 'MEDIA'],
   },
   {
     id: '07',
-    title: 'COMMERCIAL FILMS',
-    desc: 'High-quality Ad and commercial films for theatres.',
-    sub: [],
+    title: 'LAUNCH & INSIGHTS',
+    desc: 'Campaign rollout, distribution alignment, and response analysis to shape what comes next.',
+    sub: ['ROLLOUT', 'PERFORMANCE', 'ITERATION'],
   },
 ];
 
@@ -151,7 +151,7 @@ const Services = () => {
           <div className="svc-line-h"></div>
         </div>
 
-        <div className="svc-label-top">03 // WHAT WE CREATE</div>
+        <div className="svc-label-top">03 // WHAT WE ACTUALLY DO</div>
 
         <div className="svc-clock-container">
           {/* The Rotating Dial */}

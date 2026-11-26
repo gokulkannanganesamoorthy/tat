@@ -1,12 +1,12 @@
 .hero-awwwards-container {
   width: 100vw;
-  height: 100vh;
+  min-height: 100vh;
   position: relative;
   overflow: hidden;
   background-color: var(--bg-color);
   display: flex;
-  align-items: flex-end; /* Lock text to the bottom */
-  padding: 4vw;
+  align-items: flex-end;
+  padding: 7rem 4vw 4.5rem 4vw;
   box-sizing: border-box;
 }
 
@@ -19,55 +19,156 @@
   height: 100%;
   object-fit: cover;
   z-index: 1;
-  filter: brightness(0.6) contrast(1.1); /* Darken so text pops */
+  filter: brightness(0.45) contrast(1.15);
+}
+
+.hero-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    to top,
+    rgba(10, 10, 10, 0.92) 0%,
+    rgba(10, 10, 10, 0.55) 45%,
+    rgba(10, 10, 10, 0.35) 100%
+  );
+  pointer-events: none;
 }
 
 /* Typography Layer */
 .hero-content {
   position: relative;
-  z-index: 2; /* Sits above the video */
+  z-index: 2;
   width: 100%;
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+  gap: 4vw;
   align-items: flex-end;
+}
+
+.hero-left {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.hero-eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--accent-color);
 }
 
 .hero-headline {
   font-family: var(--font-display);
-  font-size: var(--text-hero);
+  font-size: clamp(2.8rem, 6.2vw, 6.8rem);
   font-weight: 500;
-  line-height: 0.85;
+  line-height: 0.92;
   color: var(--text-primary);
   margin: 0;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.035em;
   text-transform: uppercase;
+}
+
+.hero-mantra {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.1rem, 1.8vw, 1.6rem);
+  color: var(--text-primary);
+  opacity: 0.9;
+}
+
+.hero-right {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  padding-bottom: 0.4rem;
 }
 
 .hero-subheadline {
   font-family: var(--font-body);
-  font-size: 1rem;
-  font-weight: 400;
+  font-size: clamp(0.95rem, 1.15vw, 1.125rem);
+  font-weight: 500;
   color: var(--text-primary);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  max-width: 250px;
-  text-align: right;
-  margin-bottom: 2vh; /* Align visually with the massive text baseline */
+  line-height: 1.5;
+  text-transform: none;
+  letter-spacing: 0.01em;
 }
 
-@media (max-width: 768px) {
-  .hero-content {
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: flex-end;
-    gap: 2rem;
-  }
-  
-  .hero-headline {
-    font-size: clamp(3.5rem, 15vw, 6rem);
+.hero-subheadline-muted {
+  font-weight: 400;
+  color: rgba(247, 244, 237, 0.72);
+  font-size: clamp(0.88rem, 1vw, 1rem);
+}
+
+.hero-cta-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 0.75rem;
+}
+
+.hero-cta-primary {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  background-color: var(--accent-color);
+  color: var(--text-primary);
+  padding: 1rem 1.6rem;
+  min-height: 48px;
+  border: 1px solid var(--accent-color);
+  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+
+.hero-cta-primary:hover {
+  background-color: var(--text-primary);
+  color: var(--bg-color);
+  border-color: var(--text-primary);
+  transform: translateY(-2px);
+}
+
+.hero-cta-secondary {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  background-color: rgba(10, 10, 10, 0.55);
+  color: var(--text-primary);
+  padding: 1rem 1.6rem;
+  min-height: 48px;
+  border: 1px solid rgba(247, 244, 237, 0.4);
+  backdrop-filter: blur(8px);
+  transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.hero-cta-secondary:hover {
+  border-color: var(--text-primary);
+  background-color: rgba(247, 244, 237, 0.12);
+  transform: translateY(-2px);
+}
+
+.hero-cta-primary:focus-visible,
+.hero-cta-secondary:focus-visible {
+  outline: 2px solid var(--text-primary);
+  outline-offset: 3px;
+}
+
+@media (max-width: 960px) {
+  .hero-awwwards-container {
+    padding: 6.5rem 6vw 4rem 6vw;
   }
 
-  .hero-subheadline {
-    text-align: left;
+  .hero-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .hero-headline {
+    font-size: clamp(2.4rem, 11vw, 4.2rem);
   }
 }

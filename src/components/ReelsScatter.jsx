@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef } from 'react';
+import { useLayoutEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import './ReelsScatter.css';
@@ -126,8 +126,11 @@ const ReelsScatter = () => {
     <div className="reels-scatter-safe-wrapper">
       <section className="reels-scatter-container" ref={containerRef}>
         <div className="reels-overlay-text">
-          <h2 style={{ fontSize: 'clamp(1.5rem, 3.5vw, 3rem)', textTransform: 'uppercase', maxWidth: '800px', margin: '0 auto', lineHeight: '1.2' }}>
-            So these are some of the contents which you can quickly look into
+          <p style={{ fontSize: '0.85rem', letterSpacing: '0.25em', textTransform: 'uppercase', color: 'var(--accent-color)', marginBottom: '1rem' }}>
+            05 // CAMPAIGNS WE&apos;VE BROUGHT TO LIFE
+          </p>
+          <h2 style={{ fontSize: 'clamp(1.5rem, 3.5vw, 3rem)', textTransform: 'uppercase', maxWidth: '850px', margin: '0 auto', lineHeight: '1.15' }}>
+            Every frame should have a reason to exist.
           </h2>
         </div>
       

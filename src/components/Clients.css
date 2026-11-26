@@ -1,17 +1,51 @@
 .clients-section {
   background-color: var(--bg-color);
+  color: var(--text-primary);
+  padding: 12vh 6vw;
+  border-top: 1px solid rgba(247, 244, 237, 0.08);
   overflow: hidden;
 }
 
 .clients-header {
   text-align: center;
   margin-bottom: 4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.clients-eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--accent-color);
+}
+
+.clients-section .section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4.2vw, 3.8rem);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  max-width: 900px;
+}
+
+.clients-subtitle {
+  font-family: var(--font-body);
+  font-size: clamp(0.95rem, 1.1vw, 1.05rem);
+  color: rgba(247, 244, 237, 0.65);
+  max-width: 680px;
+  line-height: 1.5;
 }
 
 .clients-ticker-wrapper {
   position: relative;
   width: 100%;
   overflow: hidden;
+  padding: 1.5rem 0;
   mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
   -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
 }
@@ -28,7 +62,7 @@
 }
 
 .client-logo-item {
-  padding: 0 4rem;
+  padding: 0 3.5rem;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -36,15 +70,16 @@
 
 .client-logo-text {
   font-family: var(--font-display);
-  font-size: var(--text-3xl);
-  font-weight: 800;
-  color: rgba(15, 23, 42, 0.2); /* Faded dark blue */
+  font-size: clamp(1.75rem, 3.2vw, 2.75rem);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: rgba(247, 244, 237, 0.35);
   transition: color 0.3s ease;
   white-space: nowrap;
 }
 
 .client-logo-item:hover .client-logo-text {
-  color: var(--accent-color); /* Burgundy on hover */
+  color: var(--accent-color);
 }
 
 @keyframes tickerScroll {
@@ -52,7 +87,6 @@
     transform: translateX(0);
   }
   100% {
-    /* Translate by exactly half the width since we duplicated the array */
     transform: translateX(-50%);
   }
 }
@@ -60,8 +94,5 @@
 @media (max-width: 768px) {
   .client-logo-item {
     padding: 0 2rem;
-  }
-  .client-logo-text {
-    font-size: var(--text-2xl);
   }
 }
